@@ -9,7 +9,7 @@ Setup Instructions:
 
 2. Change the file location listed in lines 75 and 84. They should locate the files "Transmission_Membrane_coldtube" and "Reflection_Membrane_coldtube.xlsx" contained in the folder
 
-3. Make sure the packages pandas, xlsxwriter, and numpy are installed on your computer
+3. Make sure the packages pandas, xlsxwriter, CoolProp, scipy, and numpy are installed on your computer
 
 If no code has been changed, the final two lines of the output should read:
 [24.0, 23.45, 26.2, 23.55, 24.54, 24.15, 23.45, 24.57, 25.05]
