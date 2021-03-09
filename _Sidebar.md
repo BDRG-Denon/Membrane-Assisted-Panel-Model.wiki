@@ -4,6 +4,7 @@
 
 **Base Model**
 * [Installation](https://github.com/BDRG-Radiant-Panel-Model/Membrane-Assisted-Panel-Model/wiki/%22Base-Model%22-Installation)
+* [Usage](https://github.com/BDRG-Radiant-Panel-Model/Membrane-Assisted-Panel-Model/wiki/%22Base-Model%22-Installation)
 
 
 **BPS Model**
