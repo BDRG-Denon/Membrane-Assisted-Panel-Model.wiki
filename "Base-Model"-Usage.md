@@ -20,4 +20,8 @@ All distances are in meters and all input temperatures are in <sup>o</sup>C
    * RH is the relative humidity of the air surrounding the panel (enter as a decimal)
    * Real_Mem_Temp is the temperature that you know the membrane to be under these conditions. This does affect the physics aspect of the model whatsoever. The model will compare the temperature predictions it creates to those defined in this list and will return the average accuracy of the model.
    * wind is the speed of the air near the panel, but not affected by the panel's boundary layer (enter in m/s). 
-   * directly below is a commented out section 
+   * directly below is a commented-out section. Comment-out the previous environmental parameter section and uncomment this section if you want to test different parameters without disturbing the included data.
+
+### Model Outputs
+When the Heat_Transfer_Main script is Run, it will output a collection of data pertaining to each simulated scenario. The outputs are as follows:
+* Membrane Temperature: The surface temperature of the panel's membrane. Both sides of the membrane are assumed to havehe same temeprature 
