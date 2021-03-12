@@ -1,6 +1,6 @@
 ### Initiating the Model
 
-All distances are in meters and all input temperatures are in <sup>o</sup>C
+Operating the base model is fairly straightforward. Simply enter the parameters that reflect the scenario you want to simulate and ad execute the script "Heat_Transfer_Main".  All distances are in meters and all input temperatures are in <sup>o</sup>C
 
 1. Enter your model performance parameters (lines 11-12). 
    *  deltaT defines the interval by which membrane temperatures are tested. The default value of 0.05 means that temperature values, spaced by 0.05<sup>o</sup>C, will be tested, and the accuracy of the resulting membrane temperature will be ±0.05<sup>o</sup>C. Increasing this value decreases the accuracy of the results, but also decreases computation time.
