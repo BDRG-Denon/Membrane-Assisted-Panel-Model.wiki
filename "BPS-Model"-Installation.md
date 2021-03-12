@@ -3,7 +3,10 @@ This page will walk you through how to set up the python script to operate withi
 1. Install/set up TRNSYS
 2. TRNSYS interacts with Python using Type169. This is found under Utilities -> Calling External Programs -> Python -> Direct Call
 3. Open Type169. Under the Parameters tab, set Number of Inputs to 10, and Number of Outputs to 7
-4. Name the values found in the Inputs and Outputs tab. See the pictures below. A description of each input and output is given on the "Usage" page of this wiki.
+4. Name the values found in the Inputs and Outputs tab. See the pictures below. A description of each input and output is given on the "Usage" page of this wiki. Values aren't really important, set them to what is shown in the images.
 
+<img src="https://github.com/BDRG-Radiant-Panel-Model/Membrane-Assisted-Panel-Model/blob/main/Wiki_Images/Im1.PNG" width="500">
+<img src="https://github.com/BDRG-Radiant-Panel-Model/Membrane-Assisted-Panel-Model/blob/main/Wiki_Images/Im2.PNG" width="602">
 
-5. 
+5. Under the Special Cards tab, insert the full path to the file location.
+6. 
