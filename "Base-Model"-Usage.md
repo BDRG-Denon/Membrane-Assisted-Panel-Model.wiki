@@ -10,10 +10,10 @@ All distances are in meters and all input temperatures are in <sup>o</sup>C
    * panel_height is the height of the chilled surface
    * panel_width is the width of the chilled surface
    * S is the distance between the chilled surface and the surface of the membrane that is facing the chilled surface, otherwise known as the characteristic length of the flow scenario
-   * thick_film_2 is the thickness of the panel's membrane
+   * thick_film_2 is the thickness of the panel's membrane. This can be different than the thickness of the membrane used in the FTIR analysis, as beers now will be applied to the original membrane data to estimate the membrane's spectral properties at any thickness
    * E_cs is the emissivity of the chilled surface
 
-3. Enter the environmental parameters that the panel is exposed to (lines 22-29). The parameters included in the script are real measurments that were taken during the Cold Tube experiment (see papers referenced in wiki "Home"). Most of the parameters are entered as lists. This is because the model can simulate the same panel under various different environmental conditions with one run of the script. For example, if you want to simulate the panel exposed to 4 different air temperatures, simply define 4 air temperatures within the list T_air. However, all the lists must have the same number of inputs. For example, if you want the value of the chilled surface to stay the same for each simulation, the same value must be entered in T_cs 4 times. At present, only one wind speed can be entered, but this will be updated shortly.
+3. Enter the environmental parameters that the panel is exposed to (lines 22-29). The parameters included in the script are real measurements that were taken during the Cold Tube experiment (see papers referenced in wiki "Home"). Most of the parameters are entered as lists. This is because the model can simulate the same panel under various different environmental conditions with one run of the script. For example, if you want to simulate the panel exposed to 4 different air temperatures, simply define 4 air temperatures within the list T_air. However, all the lists must have the same number of inputs. For example, if you want the value of the chilled surface to stay the same for each simulation, the same value must be entered in T_cs 4 times. At present, only one wind speed can be entered, but this will be updated shortly.
    * T_cs is the temperature of the chilled surface
    * T_wall is the radiant temperature of the panel's surroundings. This is the temperature measured by a globe thermometer, or similar radiant temperature measuring device. This input must not include the radiant effect of the panel being modeled. See this link for info on how to calculate this: https://en.wikipedia.org/wiki/Mean_radiant_temperature
    * T_air is the ambient air temperature (the temperature of the air surrounding the panel)
@@ -23,6 +23,8 @@ All distances are in meters and all input temperatures are in <sup>o</sup>C
    * directly below is a commented-out section. Comment-out the previous environmental parameter section and uncomment this section if you want to test different parameters without disturbing the included data.
 
 4. Model calibrations: These should be left as-is unless one conducts their own calibration. If one is modeling a vertical panel, make sure lines 47 to 62 are not commented. If a horizontal panel is being modeled, uncomment lines 66 to 81. However, be aware that the horizontal panel model has never been calibrated, which is why no calibrations are applied.
+
+5. Finally, thick_film_1 on line 89 should be the thickness of the membrane that was measured during the FTIR analysis. 
 
 ### Model Outputs
 When the Heat_Transfer_Main script is Run, it will output a collection of data pertaining to each simulated scenario. The outputs are as follows:
