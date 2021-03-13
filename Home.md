@@ -14,12 +14,11 @@ This wiki contains two variations of the model:
 
 Radiant cooling is a technology that can provide sensible cooling to occupied spaces. Research has shown that is is more energy-efficient relative to conventional air conditioning, and can provide occupants with better thermal comfort. However, one drawback of this technology is that the cooling output of the radiant panels is limited by the dew point of the occupied environment, meaning it can be unfeasible to provide sufficient cooling in hot and humid climates. Membrane-assisted radiant cooling was designed to solve this problem, as the panel's chilled surface is isolated from the humid air surrounding the panel, allowing for sub-dewpoint cold surface temperatures and a higher cooling capacity. The purpose of this project is to allow for the simulation of a building that uses this technology. 
 
-This idea was first proposed by Morse in 1963 [1], and is currently being developed by a team of international researchers[2][3]. Below is the Cold Tube pavilion that was constructed in Singapore to demonstrate this technology. 
+This idea was first proposed by Morse in 1963 [1] and is currently being developed by a team of international researchers[2][3]. Below is the Cold Tube pavilion that was constructed in Singapore to demonstrate this technology. 
 
-<img src="https://github.com/BDRG-Radiant-Panel-Model/Membrane-Assisted-Panel-Model/blob/main/Wiki_Images/Im1.PNG" width="500">
+<img src="https://github.com/BDRG-Radiant-Panel-Model/Membrane-Assisted-Panel-Model/blob/main/Wiki_Images/ColdTubeInsideFinal.JPG" width="500">
 
-
-
+The models presented here are an outcome of the research conducted for this paper____.
 
 
 
