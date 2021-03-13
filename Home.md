@@ -16,6 +16,8 @@ Radiant cooling is a technology that can provide sensible cooling to occupied sp
 
 This idea was first proposed by Morse in 1963 [1], and is currently being developed by a team of international researchers[2][3]. Below is the Cold Tube pavilion that was constructed in Singapore to demonstrate this technology. 
 
+<img src="https://github.com/BDRG-Radiant-Panel-Model/Membrane-Assisted-Panel-Model/blob/main/Wiki_Images/Im1.PNG" width="500">
+
 
 
 
