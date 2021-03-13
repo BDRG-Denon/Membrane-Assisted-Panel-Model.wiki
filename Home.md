@@ -3,7 +3,7 @@
 
 
 
-Started this project so that fellow engineers and researchers can (hopefully) easily integrate my work into their projects. I present here the thermophysical model that can be used to predict the membrane temperature and cooling capacity of a membrane-assisted radiant panel. 
+I started this project so that fellow engineers and researchers can (hopefully) easily integrate my work into their projects. I present here the thermophysical model that can be used to predict the membrane temperature and cooling capacity of a membrane-assisted radiant panel. 
 
 This wiki contains two variations of the model:
 * The first will be referred to as the "Base Model". This model accepts environmental conditions and returns the membrane temperature and cooling capacity of the panel. 
@@ -12,9 +12,11 @@ This wiki contains two variations of the model:
 
 ## Project Background
 
-The purpose of this project is to develop one's ability to predict the operation of a membrane-assisted radiant cooling panel within a space. This includes potential energy savings, and if sufficient cooling can be supplied without causing air moisture condensation. 
+Radiant cooling is a technology that can provide sensible cooling to occupied spaces. Research has shown that is is more energy-efficient relative to conventional air conditioning, and can provide occupants with better thermal comfort. However, one drawback of this technology is that the cooling output of the radiant panels is limited by the dew point of the occupied environment, meaning it can be unfeasible to provide sufficient cooling in hot and humid climates. Membrane-assisted radiant cooling was designed to solve this problem, as the panel's chilled surface is isolated from the humid air surrounding the panel, allowing for sub-dewpoint cold surface temperatures and a higher cooling capacity. The purpose of this project is to allow for the simulation of a building that uses this technology. 
 
-The idea behind 
+This idea was first proposed by Morse in 1963 [1], and is currently being developed by a team of international researchers[2][3]. Below is the Cold Tube pavilion that was constructed in Singapore to demonstrate this technology. 
+
+
 
 
 
