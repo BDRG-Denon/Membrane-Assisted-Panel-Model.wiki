@@ -1,3 +1,5 @@
+At present, the model is not designed to be easily adaptable to different room sizes and panel orientations. Using the provided files, a room with a floor area of 250 m<sup>2</sup> and 15 occupants is simulated. However, the results of the simulation are meant to reflect an office space of 1000 m<sup>2</sup>, as 2 of the simulated walls are adiabatic.
+
 To run the model, environmental parameters must be provided to the Type169 unit while panel parameters must be set within the Python script. 
 
 
@@ -13,3 +15,7 @@ The view factors from the panel to the various occupants need to be set on line 
 </p>
 
 The view factors entered are used for both occupant thermal comfort and determining the radiant temperatures perceived by the panel. On line 144, the total view factor from the panel to human occupants is multiplied by 3, because 15 people were being modeled within the space, but only 5 view factors were entered. 
+
+The view factors from the center of the panel to the 5 room surfaces surrounding the panel need to be entered on line 450. See line comment for the order they should be entered. The view factor for the floor has the format (#-total_Panel_toHumans_F). This is because the view factor from the panel to the floor is partially obstructed by the occupants, so the (#) should be the unobstructed view factor. 
+
+Finally, on line 662, the average view factor from one occupant to another is entered, which is then multiplied by the # of occupants minus 1. This is a crude way of taking into account the effects of occupants on another occupant's MRT, and will be improved in future model development.
