@@ -9,4 +9,4 @@
 
 **BPS Model**
 * [Installation](https://github.com/BDRG-Radiant-Panel-Model/Membrane-Assisted-Panel-Model/wiki/%22BPS-Model%22-Installation)
-* [Usage](https://github.com/BDRG-Radiant-Panel-Model/Membrane-Assisted-Panel-Model/wiki/%22BPS-Model%22-Usage/_edit)
+* [Usage](https://github.com/BDRG-Radiant-Panel-Model/Membrane-Assisted-Panel-Model/wiki/%22BPS-Model%22-Usage)
