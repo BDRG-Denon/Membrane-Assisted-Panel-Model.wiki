@@ -6,15 +6,17 @@
 I started this project so that fellow engineers and researchers can (hopefully) easily integrate my work into their projects. I present here the thermophysical model that can be used to predict the membrane temperature and cooling capacity of a membrane-assisted radiant panel. 
 
 This wiki contains two variations of the model:
-* The first will be referred to as the "Base Model". This model accepts environmental conditions and returns the membrane temperature and cooling capacity of the panel. 
+* The first will be referred to as the "Base Model". This model accepts environmental conditions and panel design parameters. It then returns the membrane temperature and cooling capacity of the panel, along with heat transfer flow fluid flow information. 
 
-* The second iteration is the Building Performance Simulation Integration model, otherwise known as the "BPS Model" and was created to facilitate the integration of the Base Model within a TRNSYS environment. However, one should be able to modify the aspects of the code that receive and distribute information with the TRNSYS environment so that the "BPS Model" can interact with other Building Performance Simulation tools, such as EnergyPlus.
+* The second iteration is the Building Performance Simulation Integration model, otherwise known as the "BPS Model" and was created to facilitate the integration of the Base Model within a Building Simulation tool. The code was designed specifically for TRNSYS, however, one should be able to modify the code so that it can interact with other Building Performance Simulation tools, such as EnergyPlus.
+
+Detailed information regarding the operation of the model may soon be published in a journal, but can also be found in the master's thesis that this project is based on [1].
 
 ## Project Background
 
-Radiant cooling is a technology that can provide sensible cooling to occupied spaces. Research has shown that is is more energy-efficient relative to conventional air conditioning, and can provide occupants with better thermal comfort. However, one drawback of this technology is that the cooling output of the radiant panels is limited by the dew point of the occupied environment, meaning it can be unfeasible to provide sufficient cooling in hot and humid climates. Membrane-assisted radiant cooling was designed to solve this problem, as the panel's chilled surface is isolated from the humid air surrounding the panel, allowing for sub-dewpoint cold surface temperatures and a higher cooling capacity. The purpose of this project is to allow for the simulation of a building that uses this technology. 
+Radiant cooling is a technology used to create thermally comfortable environments by providing sensible cooling to occupied spaces. Research has shown that it is more energy-efficient relative to conventional air conditioning, and can provide occupants with better thermal comfort. However, one drawback of this technology is that the cooling output of the radiant panels is limited by the dew point of the air in the occupied environment, making it unfeasible to provide sufficient cooling in hot and humid climates without additional dehumidification. Membrane-assisted radiant panels were designed to solve this problem, as the panel's chilled surface is isolated from the humid air surrounding the panel, allowing for sub-dewpoint cold surface temperatures and a higher cooling capacity.
 
-This idea was first proposed by Morse in 1963 [1] and is currently being developed by a team of international researchers[2][3]. Below is the Cold Tube pavilion that was constructed in Singapore to demonstrate this technology. 
+This idea was first proposed by Morse in 1963 [2] and is currently being developed by a team of international researchers[3][4]. Below is the Cold Tube pavilion that was constructed in Singapore to demonstrate this technology. 
 
 <img src="https://github.com/BDRG-Radiant-Panel-Model/Membrane-Assisted-Panel-Model/blob/main/Wiki_Images/ColdTubeInsideFinal.JPG" width="500">
 
