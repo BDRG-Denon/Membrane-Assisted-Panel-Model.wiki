@@ -8,7 +8,7 @@ Operating the base model is fairly straightforward. Simply enter the parameters 
 
 
 1. Enter your model performance parameters (lines 11-12). 
-   *  deltaT defines the interval by which membrane temperatures are tested. The default value of 0.05 means that temperature values, spaced by 0.05<sup>o</sup>C, will be tested, and the accuracy of the resulting membrane temperature will be ±0.05<sup>o</sup>C. Increasing this value decreases the accuracy of the results, but also decreases computation time.
+   *  deltaT: Sets the accuracy of the membrane temperature prediction. The default value of 0.05 means that temperature prediction will have an accuracy of ±0.05<sup>o</sup>C. Increasing this value increases the accuracy of the results, but also increases computation time.
    * Orientation defines whether you want to model a horizontal or vertical panel. Set to 0 to model a vertical panel, or 1 to model a horizontal panel
 
 2. Enter the panel construction parameters (lines 14-19).
