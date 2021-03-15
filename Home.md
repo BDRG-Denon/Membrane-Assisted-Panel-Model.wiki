@@ -20,8 +20,16 @@ This idea was first proposed by Morse in 1963 [2] and is currently being develop
 
 <img src="https://github.com/BDRG-Radiant-Panel-Model/Membrane-Assisted-Panel-Model/blob/main/Wiki_Images/ColdTubeInsideFinal.JPG" width="500">
 
-The models presented here are an outcome of the research conducted for this paper____.
-
+The models presented here are an outcome of the research conducted during my master's and will hopefully soon be published.
 
 
 Thanks for coming :D I am currently working on creating the Github for this project so it'll be a little while before it is nice and polished
+
+## References
+[1] Sheppard D. Integrating membrane-assisted radiant cooling panels in building energy simulation (Doctoral dissertation, University of British Columbia).
+
+[2] Morse RN. Radiant cooling. Architectural Science Review. 1963 Jun 1;6(2):50-3.
+
+[3] Teitelbaum E, Rysanek A, Pantelic J, Aviv D, Obelz S, Buff A, Luo Y, Sheppard D, Meggers F. Revisiting radiant cooling: condensation-free heat rejection using infrared-transparent enclosures of chilled panels. Architectural Science Review. 2019 Mar 4;62(2):152-9.
+
+[4] Teitelbaum E, Chen KW, Aviv D, Bradford K, Ruefenacht L, Sheppard D, Teitelbaum M, Meggers F, Pantelic J, Rysanek A. Membrane-assisted radiant cooling for expanding thermal comfort zones globally without air conditioning. Proceedings of the National Academy of Sciences. 2020 Sep 1;117(35):21162-9.
