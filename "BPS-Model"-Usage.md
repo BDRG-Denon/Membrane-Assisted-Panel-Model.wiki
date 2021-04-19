@@ -19,3 +19,19 @@ The view factors entered are used for both occupant thermal comfort and determin
 The view factors from the center of the panel to the 5 room surfaces surrounding the panel need to be entered on line 450. See line comment for the order they should be entered. The view factor for the floor has the format (#-total_Panel_toHumans_F). This is because the view factor from the panel to the floor is partially obstructed by the occupants, so the (#) should be the unobstructed view factor. 
 
 Finally, on line 662, the average view factor from one occupant to another is entered, which is then multiplied by the # of occupants minus 1. This is a crude way of taking into account the effects of occupants on another occupant's MRT, and will be improved in future model development.
+
+## Inputs and Outputs
+
+### Inputs
+
+* **T_air1:** Air temperature of occupied space [C]
+* **RH1:** Relative humidity of occupied space [%]
+* **DeHumid_Sched:** Ignore, indicates if the humidifier should turn on
+* **T_dewpoint1:** Dewpoint temperature of occupied space [C]
+* **T_wall(N,S,E,W,F,R):** Surface temperatures of the North, South, East, West, Floor, and Roof of the occupied space
+* **T_inlet1:** Temperature of water entering the panel
+* **hot_side_flow_rate:** Flow rate of water entering the panel
+* **Day_of_year:** The day of the year
+* **Occ_Schedual_input:** Is simulated space occupied during this timestep [1 for yes, 0 for no]
+* **Heatpump_temp_signal:** Ignore
+
