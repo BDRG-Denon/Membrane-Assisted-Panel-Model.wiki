@@ -3,18 +3,18 @@
 
 
 
-I started this project so that fellow engineers and researchers can (hopefully) easily integrate my work into their projects. I present here the thermophysical model that can be used to predict the membrane temperature and cooling capacity of a membrane-assisted radiant panel. 
+I started this project so that fellow engineers and researchers can use my developed model to assess the performance of their membrane-assisted radiant panel design. I present here a thermophysical model that can be used to predict the membrane temperature and cooling capacity of a membrane-assisted radiant panel. 
 
 This wiki contains two variations of the model:
-* The first will be referred to as the "Base Model". This model accepts environmental conditions and panel design parameters. It then returns the membrane temperature and cooling capacity of the panel, along with heat transfer flow fluid flow information. 
+* The first will be referred to as the "Base Model". This model accepts environmental conditions and panel design parameters. It then returns the membrane temperature and cooling capacity of the panel, along with other relevant operational characteristics and temperatures. This model requires only Python to run.
 
-* The second iteration is the Building Performance Simulation Integration model, otherwise known as the "BPS Model" and was created to facilitate the integration of the Base Model within a Building Simulation tool. The code was designed specifically for TRNSYS, however, one should be able to modify the code so that it can interact with other Building Performance Simulation tools, such as EnergyPlus.
+* The second iteration is the Building Performance Simulation model, otherwise known as the "BPS Model" and was created to facilitate the integration of the Base Model within a Building Simulation tool. The code was designed specifically for TRNSYS, however, one should be able to modify the code so that it can interact with other Building Performance Simulation tools, such as EnergyPlus.
 
 Detailed information regarding the operation of the model may soon be published in a journal, but can also be found in the master's thesis that this project is based on [1].
 
 ## Project Background
 
-Radiant cooling is a technology used to create thermally comfortable environments by providing sensible cooling to occupied spaces. Research has shown that it is more energy-efficient relative to conventional air conditioning, and can provide occupants with better thermal comfort. However, one drawback of this technology is that the cooling output of the radiant panels is limited by the dew point of the air in the occupied environment, making it unfeasible to provide sufficient cooling in hot and humid climates without additional dehumidification. Membrane-assisted radiant panels were designed to solve this problem, as the panel's chilled surface is isolated from the humid air surrounding the panel, allowing for sub-dewpoint cold surface temperatures and a higher cooling capacity.
+Radiant cooling is an alternative to conventional air conditioning as it provides sensible cooling radiantly to occupied spaces. Research has shown that it is generally more energy-efficient relative to conventional air conditioning, and can provide occupants with better thermal comfort. However, one drawback of this technology is that the cooling output of a radiant panel is limited by the dew point of the air in the occupied environment, making it unfeasible to provide sufficient cooling in hot and humid climates without additional dehumidification. Membrane-assisted radiant panels were designed to solve this problem, as the panel's chilled surface is isolated from the humid air surrounding the panel, allowing for sub-dewpoint cold surface temperatures and a higher cooling capacity.
 
 This idea was first proposed by Morse in 1963 [2] and is currently being developed by a team of international researchers[3][4]. Below is the Cold Tube pavilion that was constructed in Singapore to demonstrate this technology. 
 
@@ -25,8 +25,7 @@ This idea was first proposed by Morse in 1963 [2] and is currently being develop
 
 The models presented here are an outcome of the research conducted during my master's and will hopefully soon be published.
 
-
-Thanks for coming :D I am currently working on creating the Github for this project so it'll be a little while before it is nice and polished
+Thanks for coming! I am currently working on creating the Github for this project so it'll be a little while before it is nice and polished
 
 ## References
 [1] Sheppard D. Integrating membrane-assisted radiant cooling panels in building energy simulation (Doctoral dissertation, University of British Columbia).
