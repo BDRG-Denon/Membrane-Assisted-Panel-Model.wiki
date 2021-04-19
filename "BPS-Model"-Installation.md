@@ -19,4 +19,6 @@ This page will walk you through how to set up the python script to operate withi
 
 <img src="https://github.com/BDRG-Denon/Membrane-Assisted-Panel-Model/blob/main/Wiki_Images/Im3.PNG" width="500">
 
+6. Repeat steps 2 and 3 in the [Base Model Installation Wiki](https://github.com/BDRG-Radiant-Panel-Model/Membrane-Assisted-Panel-Model/wiki/%22Base-Model%22-Installation) in the Python file.
+
 6. You'll likely want to set up a Type 56 Multi-zone building, but other ways of simulating a space are available. Details on how to set up a building model and the mechanical system is outside the scope of this guide, but the included TRNSYS files can be used as a reference.
