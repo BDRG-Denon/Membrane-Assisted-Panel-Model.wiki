@@ -6,13 +6,13 @@ This page will walk you through how to set up the python script to operate withi
 4. Name the values found in the Inputs and Outputs tab. See the pictures below. A description of each input and output is given on the "Usage" page of this wiki. Values aren't really important, set them to what is shown in the images.
 
 ### Inputs
-<img src="https://github.com/BDRG-Denon/Membrane-Assisted-Panel-Model/blob/main/Wiki_Images/Im1.PNG" width="500">
-<img src="https://github.com/BDRG-Denon/Membrane-Assisted-Panel-Model/blob/main/Wiki_Images/Im11.PNG" width="500">
+<img src="https://github.com/BDRG-Denon/Membrane-Assisted-Panel-Model/blob/main/Wiki_Images/In1.PNG" width="500">
+<img src="https://github.com/BDRG-Denon/Membrane-Assisted-Panel-Model/blob/main/Wiki_Images/In2.PNG" width="500">
 
 ### Outputs
-<img src="https://github.com/BDRG-Denon/Membrane-Assisted-Panel-Model/blob/main/Wiki_Images/Im2.PNG" width="500">
-<img src="https://github.com/BDRG-Denon/Membrane-Assisted-Panel-Model/blob/main/Wiki_Images/Im22.PNG" width="500">
-<img src="https://github.com/BDRG-Denon/Membrane-Assisted-Panel-Model/blob/main/Wiki_Images/Im23.PNG" width="500">
+<img src="https://github.com/BDRG-Denon/Membrane-Assisted-Panel-Model/blob/main/Wiki_Images/Out1.PNG" width="500">
+<img src="https://github.com/BDRG-Denon/Membrane-Assisted-Panel-Model/blob/main/Wiki_Images/Out2.PNG" width="500">
+<img src="https://github.com/BDRG-Denon/Membrane-Assisted-Panel-Model/blob/main/Wiki_Images/Out3.PNG" width="500">
 
 
 5. Under the Special Cards tab, insert the full path to the file location.
