@@ -9,4 +9,7 @@ This page will walk you through how to set up the python script to operate withi
 <img src="https://github.com/BDRG-Radiant-Panel-Model/Membrane-Assisted-Panel-Model/blob/main/Wiki_Images/Im2.PNG" width="500">
 
 5. Under the Special Cards tab, insert the full path to the file location.
+
+<img src="https://github.com/BDRG-Radiant-Panel-Model/Membrane-Assisted-Panel-Model/blob/main/Wiki_Images/Im3.PNG" width="500">
+
 6. 
