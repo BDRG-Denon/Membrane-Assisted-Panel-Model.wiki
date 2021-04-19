@@ -1,4 +1,4 @@
-This page will walk you through how to set up the python script to operate within TRNSYS. Please be aware that setting up the interaction between TRNSYS and Python can be difficult and additional troubleshooting may be required. 
+This page will walk you through how to set up the python script to operate within TRNSYS. Please be aware that setting up the interaction between TRNSYS and Python can be difficult and additional troubleshooting may be required. I would recommend first coupling TRNSYS with a simple Python script to ensure that the coupling process is working before attempting to use the complicated model presented here. These instructions do not cover the coupling of Python and TRNSYS. 
 
 1. Install/set up TRNSYS
 2. TRNSYS interacts with Python using Type169. This is found under Utilities -> Calling External Programs -> Python -> Direct Call
