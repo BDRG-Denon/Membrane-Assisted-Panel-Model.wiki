@@ -21,4 +21,6 @@ This page will walk you through how to set up the python script to operate withi
 
 6. Repeat steps 2 and 3 in the [Base Model Installation Wiki](https://github.com/BDRG-Radiant-Panel-Model/Membrane-Assisted-Panel-Model/wiki/%22Base-Model%22-Installation) in the Python file.
 
-6. You'll likely want to set up a Type 56 Multi-zone building, but other ways of simulating a space are available. Details on how to set up a building model and the mechanical system is outside the scope of this guide, but the included TRNSYS files can be used as a reference.
+7. On line 120, enter the location of the Excel file that contains average daily temperatures, an example of which is included in the project files.
+
+8. You'll likely want to set up a Type 56 Multi-zone building, but other ways of simulating a space are available. Details on how to set up a building model and the mechanical system is outside the scope of this guide, but the included TRNSYS files can be used as a reference.
